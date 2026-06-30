@@ -16,6 +16,7 @@
   <a href="https://linkedin.com/in/dattpanchal04"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
   <a href="mailto:dattpanchal2904@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>&nbsp;
   <a href="https://github.com/DuttPanchal04"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>&nbsp;
+    <a href="https://duttpanchal.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-152A77?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
 </div>
 
 ---
@@ -178,6 +179,8 @@ endmodule
   <a href="https://github.com/DuttPanchal04">
     <img src="https://img.shields.io/badge/GitHub-DuttPanchal04-181717?style=for-the-badge&logo=github&logoColor=white" />
   </a>
+  <a href="https://duttpanchal.netlify.app/"><img src="https://img.shields.io/badge/Portfolio-152A77?style=for-the-badge&logo=linkedin&logoColor=white" /></a>&nbsp;
+
 </div>
 
 <br/>
